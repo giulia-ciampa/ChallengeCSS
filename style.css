@@ -1,0 +1,156 @@
+body {
+margin: 0;
+font-family: "Montserrat", sans-serif;
+}
+
+.main-section {
+padding:20px;
+}
+
+.image-container {
+height: 500px;
+width: 100%;
+background-image: url(https://www.lorenzotaccioli.it/wp-content/uploads/2021/01/Lago-di-Carezza-e-panorama-naturale-circostante.jpg);
+background-position:center;
+background-repeat:no-repeat;
+background-size: contain;}
+
+.image-container-uno {
+height: 500px;
+width: 100%;
+background-image: url(https://www.greenme.it/wp-content/uploads/2025/06/lago-di-mezzo2-1024x642.jpg);
+background-position:center;
+background-repeat:no-repeat;
+background-size: contain;
+}
+
+.image-container-due {
+height: 500px;
+width: 100%;
+background-image: url(https://www.istantidibellezza.it/files/01a_ciampedie_2011--2-.JPG);
+background-position:center;
+background-repeat:no-repeat;
+background-size: contain;
+}
+
+.image-container-tre {
+height: 500px;
+width: 100%;
+background-image: url(https://www.trentino.com/images/cms/main/754x435/B-Pampeago-Pista-Agnello-ARTE--foto-Eugenio-Del-Pero-RESPIRART-p.jpg);
+background-position:center;
+background-repeat:no-repeat;
+background-size: contain;
+}
+
+.image-container-quattro {
+height: 500px;
+width: 100%;
+background-image: url(https://www.motoexcape.com/wp-content/uploads/2022/05/Passo-Costalunga-Karerpass_batch.jpg);
+background-position:center;
+background-repeat:no-repeat;
+background-size: contain;
+}
+
+.image-container-cinque {
+height: 500px;
+width: 100%;
+background-image: url(https://www.doveandiamodomani.it/escursioni/379/11.jpg);
+background-position:center;
+background-repeat:no-repeat;
+background-size: contain;
+
+}
+
+
+h1 {
+font-family: "Prata", serif;
+font-weight: 400;
+font-size: 64px;
+margin-bottom: 0;
+}
+
+h3 {
+font-family: "Prata", serif;
+font-weight: 400;
+font-size: 24px;
+margin-top: 0;
+margin-bottom: 0;
+}
+
+.autore {
+margin-top: 50px;
+font-weight: 600;
+font-style: italic;
+color: #172b1c;
+padding-top: 0.5em;
+}
+
+.autore a {
+color:#28484578;
+text-decoration: none;
+}
+
+.autore a:hover {
+color: #003c3b;
+}
+
+h6 {
+padding: 22px;
+margin-bottom: 0;
+margin-top: 56px;
+font-size: 1rem;
+color:white;
+border-radius: 6px;
+background: linear-gradient(135deg,#003c3b,#28484578);
+}
+
+ul {
+list-style-type: none;
+padding: 0;
+}
+
+li {
+padding-top: 6px; 
+padding-bottom: 6px;
+padding-left: 22px;  
+border-bottom: 1px solid #dfdfdf;
+}
+
+li a {
+    color:#003c3b;
+    text-decoration: none;
+}
+
+.lago-carezza a:visited {color: #6c5937;}
+
+.lago-di-mezzo a:visited {color: #6c5937;}
+.lago-di-mezzo h6 {background: linear-gradient(135deg,#0e2c38, #6c9cd5);}
+
+.parco-darte-respirart a:visited {color: #6c5937;}
+.parco-darte-respirart h6 {background: linear-gradient(135deg,#471d00,#d09e63);}
+
+.passo-di-costalunga a:visited {color: #6c5937;}
+.passo-di-costalunga h6 {background: linear-gradient(135deg,#0a1606,#91914d);}
+
+.rifugio-forestale-Mitterleger a:visited {color: #6c5937;}
+.rifugio-forestale-Mitterleger h6 {background: linear-gradient(135deg,#51383c,#9d7051);}
+
+.massiccio-del-catinaccio a:visited {color: #6c5937;}
+.massiccio-del-catinaccio h6 {background: linear-gradient(135deg,#51383c,#9d7051);}
+
+li a:hover {
+    color: #28484578;
+    text-decoration: none;
+}
+
+footer {
+    background-color: black;
+    padding: 16px;
+    text-align: center;}
+
+    footer a {
+    color: white;
+    text-decoration: none;}
+
+
+
